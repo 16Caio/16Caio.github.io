@@ -1,12 +1,426 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Portifólio Caio Lima</title>
-    <link rel="stylesheet" href="css/styles.css">
-</head>
-<body>
-    
-</body>
+    <link rel="stylesheet" href="css/styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,100..700;1,100..700&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/gh/lipis/flag-icons@7.2.3/css/flag-icons.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/devicon.min.css"
+    />
+  </head>
+  <body>
+    <header>
+      <div class="header-content">
+        <a href="#" class="logo">>_ caio</a>
+        <nav class="nav" id="nav">
+          <a href="#about">Sobre</a>
+          <a href="#skills">Habilidades</a>
+          <a href="#projects">Projetos</a>
+          <a href="#contact">Contato</a>
+        </nav>
+      </div>
+    </header>
+    <main>
+      <section class="hero-section" id="hero-section">
+        <div class="profile-picture">
+          <img src="img/foto-de-perfil.jpeg" alt="Caio Oshima de Lima" />
+        </div>
+        <div class="hero-main-content">
+          <h1>Caio Oshima de Lima</h1>
+          <p class="subtitle">Desenvolvedor Full Stack</p>
+          <p class="lead"></p>
+          <div class="links">
+            <a
+              href="assets/Currículo Dev - Caio Oshima de Lima.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="resume"
+              >Currículo</a
+            >
+            <a
+              href="https://github.com/16Caio"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <i class="bi bi-github"></i>
+            </a>
+            <a
+              href="https://linkedin.com/in/caio-oshima-de-lima"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <i class="bi bi-linkedin"></i>
+            </a>
+          </div>
+        </div>
+      </section>
+      <p class="hint">↓ role para ler as seções</p>
+      <section class="about-section" id="about">
+        <h2>SOBRE</h2>
+        <div class="about-text-container">
+          <div class="about-text">
+            <p>
+              Sou desenvolvedor com foco em back-end e experiência full stack,
+              atuando principalmente na construção de soluções web.
+            </p>
+            <p>
+              Já participei de projetos reais, de ponta a ponta: do contato
+              direto com o cliente e levantamento de requisitos à lógica de
+              servidor, ao banco de dados e às interfaces.
+            </p>
+            <p>
+              Gosto de entender como as coisas funcionam por trás da interface:
+              modelagem de dados, regras de negócio, autenticação, integrações.
+              Por isso, venho aprofundando meus estudos no ecossistema Java, com
+              Spring Boot, JPA/Hibernate, JUnit e Docker.
+            </p>
+          </div>
+          <div class="years-programming">
+            <p>+2</p>
+            anos programando
+          </div>
+        </div>
+        <div class="citation-container">
+          <div class="citation-icon"><i class="bi bi-quote"></i></div>
+          <p>
+            O que me motiva é a vontade de fazer parte da construção do futuro
+            por meio da tecnologia. Cada sistema bem pensado pode simplificar a
+            vida de alguém.
+          </p>
+        </div>
+        <div class="about-subsection">
+          <div class="graduation-container">
+            <h3>Formação</h3>
+            <p>
+              Análise e Desenvolvimento de Sistemas <br />
+              (FATEC Jundiaí)
+            </p>
+            <div class="graduation-timeline">
+              <div class="graduation-point">
+                <div class="timeline-dot start-dot"></div>
+                <p>jan. 2024</p>
+              </div>
+              <div class="timeline-line"></div>
+              <div class="graduation-point">
+                <div class="timeline-dot end-dot"></div>
+                <p>atual</p>
+              </div>
+            </div>
+          </div>
+          <div class="languages-container">
+            <h3>Idiomas</h3>
+            <div class="languages-card-container">
+              <div class="languages-card">
+                <span class="fi fi-br" aria-hidden="true"></span>
+                <p>Português</p>
+                <div class="languages-level">
+                  <span class="level-bar bar-active"></span>
+                  <span class="level-bar bar-active"></span>
+                  <span class="level-bar bar-active"></span>
+                  <span class="level-bar bar-active"></span>
+                </div>
+                <p>Nativo</p>
+              </div>
+              <div class="languages-card">
+                <span class="fi fi-us" aria-hidden="true"></span>
+                <p>Inglês</p>
+                <div class="languages-level">
+                  <span class="level-bar bar-active"></span>
+                  <span class="level-bar bar-active"></span>
+                  <span class="level-bar bar-active"></span>
+                  <span class="level-bar"></span>
+                </div>
+                <p>Avançado</p>
+              </div>
+              <div class="languages-card">
+                <span class="fi fi-it" aria-hidden="true"></span>
+                <p>Italiano</p>
+                <div class="languages-level">
+                  <span class="level-bar bar-active"></span>
+                  <span class="level-bar"></span>
+                  <span class="level-bar"></span>
+                  <span class="level-bar"></span>
+                </div>
+                <p>Básico</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="skills-section" id="skills">
+        <h2>HABILIDADES</h2>
+        <div class="skills-container">
+          <div class="skills-box">
+            <h3>Front-End</h3>
+            <div class="skills-list">
+              <div class="skill-card">
+                <i class="devicon-html5-plain colored"></i>
+                <p>HTML</p>
+              </div>
+              <div class="skill-card">
+                <i class="devicon-css3-plain colored"></i>
+                <p>CSS</p>
+              </div>
+              <div class="skill-card">
+                <i class="devicon-javascript-plain colored"></i>
+                <p>JavaScript</p>
+              </div>
+              <div class="skill-card">
+                <i class="devicon-bootstrap-plain colored"></i>
+                <p>Bootstrap</p>
+              </div>
+              <div class="skill-card studying" title="Em estudo">
+                <i class="devicon-react-plain colored"></i>
+                <p>React</p>
+              </div>
+            </div>
+          </div>
+          <div class="skills-box">
+            <h3>Back-End</h3>
+            <div class="skills-list">
+              <div class="skill-card">
+                <i class="devicon-java-plain colored"></i>
+                <p>Java</p>
+              </div>
+              <div class="skill-card">
+                <i class="devicon-php-plain colored"></i>
+                <p>PHP</p>
+              </div>
+              <div class="skill-card">
+                <i class="devicon-python-plain colored"></i>
+                <p>Python</p>
+              </div>
+              <div class="skill-card studying" title="Em estudo">
+                <i class="devicon-spring-plain colored"></i>
+                <p>Spring Boot</p>
+              </div>
+              <div class="skill-card studying" title="Em estudo">
+                <i class="devicon-hibernate-plain mono"></i>
+                <p>JPA/<br />Hibernate</p>
+              </div>
+              <div class="skill-card studying" title="Em estudo">
+                <i class="devicon-junit-plain colored"></i>
+                <p>JUnit</p>
+              </div>
+            </div>
+          </div>
+          <div class="skills-box">
+            <h3>Banco de Dados</h3>
+            <div class="skills-list">
+              <div class="skill-card">
+                <i class="devicon-mysql-plain colored"></i>
+                <p>MySQL</p>
+              </div>
+              <div class="skill-card">
+                <i class="devicon-microsoftsqlserver-plain colored"></i>
+                <p>SQL Server</p>
+              </div>
+              <div class="skill-card studying" title="Em estudo">
+                <i class="devicon-postgresql-plain colored"></i>
+                <p>PostgreSQL</p>
+              </div>
+            </div>
+          </div>
+          <div class="skills-box">
+            <h3>Ferramentas</h3>
+            <div class="skills-list">
+              <div class="skill-card">
+                <i class="devicon-git-plain colored"></i>
+                <p>Git</p>
+              </div>
+              <div class="skill-card">
+                <i class="devicon-github-original mono"></i>
+                <p>GitHub</p>
+              </div>
+              <div class="skill-card">
+                <i class="devicon-notion-plain mono"></i>
+                <p>Notion</p>
+              </div>
+              <div class="skill-card studying" title="Em estudo">
+                <i class="devicon-docker-plain colored"></i>
+                <p>Docker</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="skills-legend">
+          <span class="legend-dot"></span>
+          <p>em estudo</p>
+        </div>
+      </section>
+      <section class="projects-section" id="projects">
+        <h2>PROJETOS</h2>
+        <div class="projects-container">
+          <article class="project-card" data-project="encontreocampo">
+            <div class="project-preview">
+              <img
+                src="img/encontreocampo/EncontreOCampo - index.png"
+                alt="Captura de tela do EncontreOCampo"
+              />
+              <div class="project-overlay">
+                <i class="bi bi-eye" aria-hidden="true"></i>
+                <span>ver detalhes</span>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-header">
+                <h3>EncontreOCampo</h3>
+                <span class="project-tag">Freelance</span>
+              </div>
+              <dl class="project-details">
+                <div>
+                  <dt>Problema</dt>
+                  <dd>negociação entre produtores e compradores</dd>
+                </div>
+                <div>
+                  <dt>O que fiz</dt>
+                  <dd>propostas, chat e avaliações</dd>
+                </div>
+                <div>
+                  <dt>Destaque</dt>
+                  <dd>assinatura digital das duas partes</dd>
+                </div>
+              </dl>
+              <div class="project-stack">
+                <i class="devicon-php-plain colored" title="PHP"></i>
+                <i
+                  class="devicon-javascript-plain colored"
+                  title="JavaScript"
+                ></i>
+                <i class="devicon-html5-plain colored" title="HTML"></i>
+                <i class="devicon-css3-plain colored" title="CSS"></i>
+                <i class="devicon-mysql-plain colored" title="MySQL"></i>
+                <i class="bi bi-stripe mono" title="Stripe"></i>
+              </div>
+            </div>
+          </article>
+          <article class="project-card" data-project="japiwatch">
+            <div class="project-preview">
+              <img src="img/japiwatch/japiwatch-index.png" alt="Captura de tela do JapiWatch" />
+              <div class="project-overlay">
+                <i class="bi bi-eye" aria-hidden="true"></i>
+                <span>ver detalhes</span>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-header">
+                <h3>JapiWatch</h3>
+                <span class="project-tag academic">Acadêmico</span>
+              </div>
+              <dl class="project-details">
+                <div>
+                  <dt>Problema</dt>
+                  <dd>registrar a biodiversidade da Serra do Japi</dd>
+                </div>
+                <div>
+                  <dt>O que fiz</dt>
+                  <dd>interfaces, banco de dados e documentação UML</dd>
+                </div>
+                <div>
+                  <dt>Destaque</dt>
+                  <dd>moderação por administradores</dd>
+                </div>
+              </dl>
+              <div class="project-stack">
+                <i class="devicon-php-plain colored" title="PHP"></i>
+                <i
+                  class="devicon-javascript-plain colored"
+                  title="JavaScript"
+                ></i>
+                <i class="devicon-html5-plain colored" title="HTML"></i>
+                <i class="devicon-css3-plain colored" title="CSS"></i>
+                <i class="devicon-mysql-plain colored" title="MySQL"></i>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+      <section class="contact-section" id="contact">
+        <h2>CONTATO</h2>
+        <div class="contact-content">
+          <h3>Quer concretizar um projeto ou uma oportunidade?</h3>
+          <p class="contact-text">
+            Me mande uma mensagem. Respondo o mais rápido que puder.
+          </p>
+          <div class="contact-email">
+            <a
+              class="contact-btn primary"
+              href="mailto:caio.oshima16@gmail.com?subject=Contato%20pelo%20portf%C3%B3lio"
+            >
+              <i class="bi bi-envelope" aria-hidden="true"></i>
+              caio.oshima16@gmail.com
+            </a>
+            <button
+              class="contact-btn copy"
+              id="copy-email"
+              type="button"
+              data-email="caio.oshima16@gmail.com"
+            >
+              <i class="bi bi-copy" aria-hidden="true"></i>
+              <span aria-live="polite">copiar</span>
+            </button>
+          </div>
+          <div class="contact-links">
+            <a
+              class="contact-btn"
+              href="https://github.com/16Caio"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <i class="bi bi-github" aria-hidden="true"></i>
+              GitHub
+            </a>
+            <a
+              class="contact-btn"
+              href="https://linkedin.com/in/caio-oshima-de-lima"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <i class="bi bi-linkedin" aria-hidden="true"></i>
+              LinkedIn
+            </a>
+            <a
+              class="contact-btn"
+              href="https://wa.me/5511949146556?text=Ol%C3%A1,%20Caio!%20Vi%20seu%20portf%C3%B3lio%20e%20gostaria%20de%20conversar."
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <i class="bi bi-whatsapp" aria-hidden="true"></i>
+              WhatsApp
+            </a>
+          </div>
+          <p class="contact-location">
+            <i class="bi bi-geo-alt" aria-hidden="true"></i>
+            Jundiaí, SP · aberto a oportunidades presenciais, híbridas e remotas
+          </p>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="footer-content">
+        <p>© 2026 Caio Oshima de Lima</p>
+        <a href="#">
+          <i class="bi bi-arrow-up" aria-hidden="true"></i>
+          voltar ao topo
+        </a>
+      </div>
+    </footer>
+    <script src="js/scripts.js"></script>
+  </body>
 </html>
